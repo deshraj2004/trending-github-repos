@@ -7,39 +7,39 @@ Daily archive of top trending repositories on GitHub, synced with [Trending GitH
 - [September 2026](archive/2026-09.md) (30 days: Sep 1 – Sep 30)
 - [October 2026](archive/2026-10.md) (24 days: Oct 1 – Oct 31)
 - [November 2026](archive/2026-11.md) (17 days: Nov 1 – Nov 30)
-- [December 2026](archive/2026-12.md) (18 days: Dec 1 – Dec 19)
+- [December 2026](archive/2026-12.md) (19 days: Dec 1 – Dec 20)
 
 ---
 
-## 2026-12-19
+## 2026-12-20
 
-1. [mattpocock/skills](https://github.com/mattpocock/skills)  
-Description: Skills for Real Engineers. Straight from my .agents directory.  
-Language: Shell | Stars: 352,049 (1,243 stars today) | Forks: 29,848  
+1. [google/GNM](https://github.com/google/GNM)  
+Description: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.  
+Language: Python | Stars: 2,950 (351 stars today) | Forks: 282  
 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)  
 Description: Cinematic launch films and motion design from code, directed by your coding agent.  
-Language: TypeScript | Stars: 4,014 (677 stars today) | Forks: 274  
-3. [openai/plugins](https://github.com/openai/plugins)  
-Description: OpenAI Plugins.  
-Language: JavaScript | Stars: 12,002 (1,136 stars today) | Forks: 1,403  
-4. [php/php-src](https://github.com/php/php-src)  
-Description: The PHP Interpreter.  
-Language: C | Stars: 41,982 (24 stars today) | Forks: 8,563  
-5. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)  
-Description: Skills for the Gemini API, SDK and model/agent interactions.  
-Language: Python | Stars: 6,577 (718 stars today) | Forks: 678  
+Language: TypeScript | Stars: 5,312 (1,319 stars today) | Forks: 339  
+3. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)  
+Description: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
+Language: Python | Stars: 52,157 (91 stars today) | Forks: 7,597  
+4. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)  
+Description: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.  
+Language: JavaScript | Stars: 460 (21 stars today) | Forks: 268  
+5. [mattpocock/skills](https://github.com/mattpocock/skills)  
+Description: Skills for Real Engineers. Straight from my .agents directory.  
+Language: Shell | Stars: 353,062 (1,170 stars today) | Forks: 29,930  
 6. [commaai/openpilot](https://github.com/commaai/openpilot)  
 Description: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.  
-Language: Python | Stars: 65,840 (719 stars today) | Forks: 11,615  
-7. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)  
-Description: from vibe coding to agentic engineering - practice makes claude perfect.  
-Language: HTML | Stars: 73,574 (1,184 stars today) | Forks: 7,145  
-8. [obra/superpowers](https://github.com/obra/superpowers)  
-Description: An agentic skills framework & software development methodology that works.  
-Language: Shell | Stars: 340,438 (712 stars today) | Forks: 30,302  
-9. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)  
-Description: Open, Multi-modal Catalog for Data & AI.  
-Language: Java | Stars: 4,013 (68 stars today) | Forks: 754  
-10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)  
+Language: Python | Stars: 66,201 (382 stars today) | Forks: 11,639  
+7. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)  
 Description: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.  
-Language: Rust | Stars: 10,562 (24 stars today) | Forks: 884
+Language: Rust | Stars: 11,091 (595 stars today) | Forks: 904  
+8. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)  
+Description: PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models.  
+Language: Python | Stars: 4,126 (304 stars today) | Forks: 908  
+9. [antirez/ds4](https://github.com/antirez/ds4)  
+Description: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm.  
+Language: C | Stars: 24,860 (77 stars today) | Forks: 2,446  
+10. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)  
+Description: Seamlessly bridge LLMs with real-world offensive security capabilities.  
+Language: Python | Stars: 15,748 (299 stars today) | Forks: 3,266
