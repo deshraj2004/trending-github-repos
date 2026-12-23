@@ -7,39 +7,39 @@ Daily archive of top trending repositories on GitHub, synced with [Trending GitH
 - [September 2026](archive/2026-09.md) (30 days: Sep 1 – Sep 30)
 - [October 2026](archive/2026-10.md) (24 days: Oct 1 – Oct 31)
 - [November 2026](archive/2026-11.md) (17 days: Nov 1 – Nov 30)
-- [December 2026](archive/2026-12.md) (21 days: Dec 1 – Dec 22)
+- [December 2026](archive/2026-12.md) (22 days: Dec 1 – Dec 23)
 
 ---
 
-## 2026-12-22
+## 2026-12-23
 
-1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)  
-Description: Cinematic launch films and motion design from code, directed by your coding agent.  
-Language: TypeScript | Stars: 8,838 (1,926 stars today) | Forks: 571  
+1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)  
+Description: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.  
+Language: Python | Stars: 8,785 (2,518 stars today) | Forks: 776  
 2. [google/GNM](https://github.com/google/GNM)  
 Description: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.  
-Language: Python | Stars: 6,640 (1,839 stars today) | Forks: 587  
-3. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)  
-Description: The #1 Open Source Pentest Harness.  
-Language: TypeScript | Stars: 4,084 (1,134 stars today) | Forks: 667  
-4. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)  
-Description: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.  
-Language: Python | Stars: 133,150 (1,640 stars today) | Forks: 14,967  
-5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)  
-Description: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.  
-Language: Rust | Stars: 12,539 (793 stars today) | Forks: 969  
+Language: Python | Stars: 8,215 (2,312 stars today) | Forks: 737  
+3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)  
+Description: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  
+Language: C++ | Stars: 12,134 (568 stars today) | Forks: 1,292  
+4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)  
+Description: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  
+Language: Python | Stars: 7,844 (324 stars today) | Forks: 789  
+5. [google/skills](https://github.com/google/skills)  
+Description: Agent Skills for Google products and technologies.  
+Language: Python | Stars: 26,737 (117 stars today) | Forks: 2,231  
 6. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)  
 Description: "Vibe-Trading: Your Personal Trading Agent"  
-Language: Python | Stars: 41,698 (311 stars today) | Forks: 6,699  
+Language: Python | Stars: 42,423 (838 stars today) | Forks: 6,749  
 7. [NVIDIA/garak](https://github.com/NVIDIA/garak)  
 Description: the LLM vulnerability scanner.  
-Language: Python | Stars: 11,887 (678 stars today) | Forks: 1,823  
-8. [scenario-labs/skills](https://github.com/scenario-labs/skills)  
-Description: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.  
-Language: Python | Stars: 5,680 (115 stars today) | Forks: 542  
-9. [affaan-m/ECC](https://github.com/affaan-m/ECC)  
-Description: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.  
-Language: JavaScript | Stars: 326,314 (616 stars today) | Forks: 47,658  
-10. [1jehuang/jcode](https://github.com/1jehuang/jcode)  
-Description: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows.  
-Language: Rust | Stars: 23,436 (442 stars today) | Forks: 2,759
+Language: Python | Stars: 12,526 (1,025 stars today) | Forks: 1,877  
+8. [google-research/harness2](https://github.com/google-research/harness2)  
+Description: No description provided.  
+Language: Python | Stars: 32,446 (510 stars today) | Forks: 3,204  
+9. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)  
+Description: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.  
+Language: Go | Stars: 59,997 (63 stars today) | Forks: 4,653  
+10. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)  
+Description: The #1 Open Source Pentest Harness.  
+Language: TypeScript | Stars: 5,012 (1,089 stars today) | Forks: 782
