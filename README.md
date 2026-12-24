@@ -7,39 +7,39 @@ Daily archive of top trending repositories on GitHub, synced with [Trending GitH
 - [September 2026](archive/2026-09.md) (30 days: Sep 1 – Sep 30)
 - [October 2026](archive/2026-10.md) (24 days: Oct 1 – Oct 31)
 - [November 2026](archive/2026-11.md) (17 days: Nov 1 – Nov 30)
-- [December 2026](archive/2026-12.md) (22 days: Dec 1 – Dec 23)
+- [December 2026](archive/2026-12.md) (23 days: Dec 1 – Dec 24)
 
 ---
 
-## 2026-12-23
+## 2026-12-24
 
-1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)  
-Description: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.  
-Language: Python | Stars: 8,785 (2,518 stars today) | Forks: 776  
-2. [google/GNM](https://github.com/google/GNM)  
-Description: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.  
-Language: Python | Stars: 8,215 (2,312 stars today) | Forks: 737  
-3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)  
-Description: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  
-Language: C++ | Stars: 12,134 (568 stars today) | Forks: 1,292  
-4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)  
-Description: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  
-Language: Python | Stars: 7,844 (324 stars today) | Forks: 789  
-5. [google/skills](https://github.com/google/skills)  
-Description: Agent Skills for Google products and technologies.  
-Language: Python | Stars: 26,737 (117 stars today) | Forks: 2,231  
-6. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)  
-Description: "Vibe-Trading: Your Personal Trading Agent"  
-Language: Python | Stars: 42,423 (838 stars today) | Forks: 6,749  
-7. [NVIDIA/garak](https://github.com/NVIDIA/garak)  
-Description: the LLM vulnerability scanner.  
-Language: Python | Stars: 12,526 (1,025 stars today) | Forks: 1,877  
-8. [google-research/harness2](https://github.com/google-research/harness2)  
-Description: No description provided.  
-Language: Python | Stars: 32,446 (510 stars today) | Forks: 3,204  
-9. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)  
-Description: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.  
-Language: Go | Stars: 59,997 (63 stars today) | Forks: 4,653  
-10. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)  
-Description: The #1 Open Source Pentest Harness.  
-Language: TypeScript | Stars: 5,012 (1,089 stars today) | Forks: 782
+1. [mlflow/mlflow](https://github.com/mlflow/mlflow)  
+Description: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.  
+Language: Python | Stars: 29,465 (14 stars today) | Forks: 6,798  
+2. [pydantic/pydantic](https://github.com/pydantic/pydantic)  
+Description: Data validation using Python type hints.  
+Language: Python | Stars: 30,144 (34 stars today) | Forks: 3,401  
+3. [apache/kafka](https://github.com/apache/kafka)  
+Description: Apache Kafka - A distributed event streaming platform.  
+Language: Java | Stars: 34,448 (17 stars today) | Forks: 15,790  
+4. [solidjs/solid](https://github.com/solidjs/solid)  
+Description: A declarative, efficient, and flexible JavaScript library for building user interfaces.  
+Language: TypeScript | Stars: 37,186 (1 star today) | Forks: 1,263  
+5. [sveltejs/svelte](https://github.com/sveltejs/svelte)  
+Description: web development for the rest of us.  
+Language: JavaScript | Stars: 90,232 (24 stars today) | Forks: 5,467  
+6. [golang/go](https://github.com/golang/go)  
+Description: The Go programming language.  
+Language: Go | Stars: 138,397 (45 stars today) | Forks: 19,617  
+7. [dmlc/xgboost](https://github.com/dmlc/xgboost)  
+Description: Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow.  
+Language: C++ | Stars: 29,163 (5 stars today) | Forks: 9,045  
+8. [vllm-project/vllm](https://github.com/vllm-project/vllm)  
+Description: A high-throughput and memory-efficient inference and serving engine for LLMs.  
+Language: Python | Stars: 99,418 (55 stars today) | Forks: 26,715  
+9. [n8n-io/n8n](https://github.com/n8n-io/n8n)  
+Description: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  
+Language: TypeScript | Stars: 215,132 (139 stars today) | Forks: 61,967  
+10. [electron/electron](https://github.com/electron/electron)  
+Description: Build cross-platform desktop apps with JavaScript, HTML, and CSS.  
+Language: C++ | Stars: 124,510 (17 stars today) | Forks: 18,020
