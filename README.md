@@ -7,39 +7,39 @@ Daily archive of top trending repositories on GitHub, synced with [Trending GitH
 - [September 2026](archive/2026-09.md) (30 days: Sep 1 – Sep 30)
 - [October 2026](archive/2026-10.md) (24 days: Oct 1 – Oct 31)
 - [November 2026](archive/2026-11.md) (17 days: Nov 1 – Nov 30)
-- [December 2026](archive/2026-12.md) (26 days: Dec 1 – Dec 27)
+- [December 2026](archive/2026-12.md) (27 days: Dec 1 – Dec 28)
 
 ---
 
-## 2026-12-27
+## 2026-12-28
 
 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)  
 Description: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达  
-Language: Python | Stars: 19,496 (1,295 stars today) | Forks: 2,696  
+Language: Python | Stars: 21,079 (1,579 stars today) | Forks: 2,836  
 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)  
 Description: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.  
-Language: Python | Stars: 7,981 (519 stars today) | Forks: 762  
-3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)  
-Description: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.  
-Language: Python | Stars: 172,900 (1,280 stars today) | Forks: 17,945  
-4. [google/or-tools](https://github.com/google/or-tools)  
+Language: Python | Stars: 9,041 (770 stars today) | Forks: 823  
+3. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)  
+Description: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.  
+Language: Python | Stars: 126,768 (1,913 stars today) | Forks: 11,479  
+4. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)  
+Description: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.  
+Language: Python | Stars: 8,089 (675 stars today) | Forks: 1,153  
+5. [google/or-tools](https://github.com/google/or-tools)  
 Description: Google's Operations Research tools.  
-Language: C++ | Stars: 15,246 (247 stars today) | Forks: 2,672  
-5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)  
-Description: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  
-Language: Python | Stars: 12,771 (1,377 stars today) | Forks: 1,175  
-6. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)  
-Description: No description provided.  
-Language: TypeScript | Stars: 10,990 (251 stars today) | Forks: 2,419  
-7. [thesysdev/openui](https://github.com/thesysdev/openui)  
-Description: The Open Standard for Generative UI.  
-Language: TypeScript | Stars: 26,728 (910 stars today) | Forks: 1,745  
-8. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)  
-Description: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.  
-Language: Go | Stars: 61,852 (437 stars today) | Forks: 4,793  
-9. [google-gemini/demolab](https://github.com/google-gemini/demolab)  
+Language: C++ | Stars: 15,973 (649 stars today) | Forks: 2,754  
+6. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)  
+Description: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.  
+Language: Python | Stars: 87,208 (963 stars today) | Forks: 7,108  
+7. [google-gemini/demolab](https://github.com/google-gemini/demolab)  
 Description: Skills, prompts, and scripts used to build and reproduce Gemini model demos.  
-Language: JavaScript | Stars: 10,738 (736 stars today) | Forks: 664  
-10. [future-agi/future-agi](https://github.com/future-agi/future-agi)  
-Description: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Guardrails. Self-hostable. Apache 2.0.  
-Language: Python | Stars: 6,434 (698 stars today) | Forks: 799
+Language: JavaScript | Stars: 11,314 (504 stars today) | Forks: 697  
+8. [openai/whisper](https://github.com/openai/whisper)  
+Description: Robust Speech Recognition via Large-Scale Weak Supervision.  
+Language: Python | Stars: 116,303 (204 stars today) | Forks: 14,115  
+9. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)  
+Description: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).  
+Language: Python | Stars: 1,176 (227 stars today) | Forks: 229  
+10. [HeyPuter/everything](https://github.com/HeyPuter/everything)  
+Description: We're rebuilding and open-sourcing the world's software from scratch.  
+Language: JavaScript | Stars: 14,554 (1,529 stars today) | Forks: 1,483
