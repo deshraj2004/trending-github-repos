@@ -8,38 +8,39 @@ Daily archive of top trending repositories on GitHub, synced with [Trending GitH
 - [October 2026](archive/2026-10.md) (24 days: Oct 1 – Oct 31)
 - [November 2026](archive/2026-11.md) (17 days: Nov 1 – Nov 30)
 - [December 2026](archive/2026-12.md) (30 days: Dec 1 – Dec 31)
+- [January 2027](archive/2027-01.md) (1 day: Jan 1)
 
 ---
 
-## 2026-12-31
+## 2027-01-01
 
-1. [cursor/plugins](https://github.com/cursor/plugins)  
-Description: Cursor plugin specification and official plugins.  
-Language: TypeScript | Stars: 32,729 (2,574 stars today) | Forks: 3,456  
-2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)  
+1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)  
 Description: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.  
-Language: Python | Stars: 14,814 (2,326 stars today) | Forks: 1,191  
-3. [mattpocock/skills](https://github.com/mattpocock/skills)  
+Language: Python | Stars: 15,972 (1,260 stars today) | Forks: 1,293  
+2. [mattpocock/skills](https://github.com/mattpocock/skills)  
 Description: Skills for Real Engineers. Straight from my .agents directory.  
-Language: Shell | Stars: 362,427 (1,689 stars today) | Forks: 30,644  
-4. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)  
-Description: VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.  
-Language: Python | Stars: 46,733 (495 stars today) | Forks: 5,291  
-5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)  
-Description: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.  
-Language: Rust | Stars: 134,035 (1,065 stars today) | Forks: 8,205  
-6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)  
-Description: Autonomous Hacking Agent for Red Team.  
-Language: Python | Stars: 32,141 (2,052 stars today) | Forks: 5,657  
-7. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)  
-Description: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.  
-Language: Go | Stars: 97,229 (635 stars today) | Forks: 11,918  
-8. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)  
-Description: Paused. Updates: thisnick.me/updates.  
-Language: HTML | Stars: 5,779 (1,024 stars today) | Forks: 2,336  
-9. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)  
-Description: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.  
-Language: JavaScript | Stars: 69,950 (313 stars today) | Forks: 10,485  
-10. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)  
+Language: Shell | Stars: 363,620 (1,489 stars today) | Forks: 30,745  
+3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)  
+Description: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.  
+Language: TypeScript | Stars: 56,010 (207 stars today) | Forks: 6,612  
+4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)  
 Description: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.  
-Language: Python | Stars: 89,764 (403 stars today) | Forks: 7,231
+Language: Python | Stars: 90,602 (968 stars today) | Forks: 7,271  
+5. [soxoj/maigret](https://github.com/soxoj/maigret)  
+Description: 🕵️‍♂️ Collect a dossier on a person by username from 30K websites.  
+Language: Python | Stars: 42,963 (152 stars today) | Forks: 3,575  
+6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)  
+Description: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.  
+Language: TypeScript | Stars: 227,390 (1,189 stars today) | Forks: 11,855  
+7. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)  
+Description: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.  
+Language: TypeScript | Stars: 9,596 (318 stars today) | Forks: 687  
+8. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)  
+Description: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows.  
+Language: Go | Stars: 8,771 (35 stars today) | Forks: 598  
+9. [bytedance/deer-flow](https://github.com/bytedance/deer-flow)  
+Description: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.  
+Language: Python | Stars: 88,301 (376 stars today) | Forks: 12,648  
+10. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)  
+Description: UEFI pre-driver NVIDIA GPU unlocker (SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable systems (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.  
+Language: Rust | Stars: 7,814 (1,774 stars today) | Forks: 556
